@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Primitive Data Types (String Concatenation)</title>
+</head>
+<body>
+
+  <h2>Primitive Data Types Output:</h2>
+  <div id="output"></div>
+
+  <script>
+    // Declare primitive data type variables
+    let myName = "John";                        // String
+    let age = 25;                               // Number
+    let isStudent = true;                       // Boolean
+    let address;                                // Undefined
+    let middleName = null;                      // Null
+    let id = Symbol("uniqueId");                // Symbol
+    let bigNumber = 12345678901234567890n;      // BigInt
+
+    // Create output using string concatenation
+    let output = 
+      "<p><strong>String:</strong> " + myName + "</p>" +
+      "<p><strong>Number:</strong> " + age + "</p>" +
+      "<p><strong>Boolean:</strong> " + isStudent + "</p>" +
+      "<p><strong>Undefined:</strong> " + address + "</p>" +
+      "<p><strong>Null:</strong> " + middleName + "</p>" +
+      "<p><strong>Symbol:</strong> " + id.toString() + "</p>" +
+      "<p><strong>BigInt:</strong> " + bigNumber + "</p>";
+
+    // Display output in the browser
+    document.getElementById("output").innerHTML = output;
+  </script>
+
+</body>
+</html>
